@@ -628,6 +628,13 @@ main p + p { margin-top: 1.2em; }
   flex: none;
 }
 
+.hero-tag { margin-top: 12px; font-weight: 500; }
+
+.open-dates { border-top: 1px solid rgba(255, 255, 255, 0.4); }
+.open-dates > div { padding: 24px 0; border-bottom: 1px solid rgba(255, 255, 255, 0.24); }
+.open-dates dt { font-size: var(--fs-small); color: rgba(255, 255, 255, 0.82); }
+.open-dates dd { margin-top: 6px; font-size: var(--fs-h3); font-weight: 700; color: #fff; }
+
 .entry-form { padding-top: 8px; }
 
 .entry-form label {

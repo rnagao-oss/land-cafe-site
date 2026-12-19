@@ -295,8 +295,8 @@ main p + p { margin-top: 1.2em; }
   position: absolute;
   inset: 0;
   background:
-    linear-gradient(180deg, rgba(20, 24, 18, 0.28) 0%, rgba(20, 24, 18, 0) 32%, rgba(20, 24, 18, 0.6) 100%),
-    linear-gradient(90deg, rgba(20, 24, 18, 0.4) 0%, rgba(20, 24, 18, 0) 60%);
+    linear-gradient(180deg, rgba(20, 24, 18, 0.4) 0%, rgba(20, 24, 18, 0.1) 30%, rgba(20, 24, 18, 0.55) 100%),
+    linear-gradient(90deg, rgba(20, 24, 18, 0.72) 0%, rgba(20, 24, 18, 0.46) 45%, rgba(20, 24, 18, 0) 80%);
 }
 
 .hero-inner {
@@ -974,7 +974,7 @@ img.wordmark { display: inline; height: 0.78em; width: auto; vertical-align: -0.
 
   .hero { min-height: 88svh; }
   .hero-overlay {
-    background: linear-gradient(180deg, rgba(20, 24, 18, 0.36) 0%, rgba(20, 24, 18, 0.16) 30%, rgba(20, 24, 18, 0.74) 100%);
+    background: linear-gradient(180deg, rgba(20, 24, 18, 0.42) 0%, rgba(20, 24, 18, 0.34) 30%, rgba(20, 24, 18, 0.78) 100%);
   }
   .hero-inner { padding-top: 150px; }
   .hero h1 { font-size: 1.625rem; }

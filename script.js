@@ -63,3 +63,18 @@ if (window.budoux && window.budoux.jaParser) {
     .querySelectorAll("h1, h2, h3, .lead, .hero-copy, dt, summary")
     .forEach(applyBudoux);
 }
+
+document.querySelectorAll("[data-gallery]").forEach((band) => {
+  const track = band.querySelector(".gallery-track");
+  if (!track || reduceMotion) return;
+  [...track.children].forEach((li) => {
+    const copy = li.cloneNode(true);
+    copy.setAttribute("aria-hidden", "true");
+    track.appendChild(copy);
+  });
+  const setSpeed = () => {
+    track.style.setProperty("--gallery-time", `${Math.round(track.scrollWidth / 2 / 50)}s`);
+  };
+  setSpeed();
+  window.addEventListener("load", setSpeed);
+});

@@ -1016,7 +1016,6 @@ img.wordmark { display: inline; height: 0.78em; width: auto; vertical-align: -0.
 .gallery .sec-head { margin-bottom: 40px; }
 .gallery-band { --gh: clamp(190px, 26vw, 360px); overflow: hidden; }
 .gallery-track { display: flex; gap: 12px; width: max-content; list-style: none; margin: 0; padding: 0 12px 0 0; animation: gallery-flow var(--gallery-time, 240s) linear infinite; }
-.gallery-band:hover .gallery-track { animation-play-state: paused; }
 .gallery-track li { flex: none; }
 .gallery-track img { display: block; height: var(--gh); width: auto; border-radius: 4px; }
 @keyframes gallery-flow { to { transform: translateX(-50%); } }

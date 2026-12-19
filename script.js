@@ -73,7 +73,7 @@ document.querySelectorAll("[data-gallery]").forEach((band) => {
     track.appendChild(copy);
   });
   const setSpeed = () => {
-    track.style.setProperty("--gallery-time", `${Math.round(track.scrollWidth / 2 / 50)}s`);
+    track.style.setProperty("--gallery-time", `${Math.round(track.scrollWidth / 2 / 80)}s`);
   };
   setSpeed();
   window.addEventListener("load", setSpeed);
